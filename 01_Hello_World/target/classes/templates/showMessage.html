@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Message app</title>
+</head>
+<body>
+  <h2>Message received :: <span th:text="${msg}"> </span></h2>
+  <input type="text" name="txt" th:value="${msg}">
+  
+</body>
+</html>
